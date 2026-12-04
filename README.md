@@ -66,12 +66,12 @@ A modular framework designed for web security auditing, reconnaissance, vulnerab
 - Security reporting
 - Modular architecture
 
-### [NetSentinel / IP Decoder](https://github.com/corujareal/ipdecoder)
+### [NETSENTINEL](https://github.com/corujareal/NETSENTINEL)
 
 ![Bash](https://img.shields.io/badge/Bash-101010?style=flat-square&logo=gnubash&logoColor=EF365B)
 ![Networking](https://img.shields.io/badge/Networking-C40233?style=flat-square)
 
-An interactive Linux toolkit for network discovery, DNS resolution and local system diagnostics. NetSentinel is the new documentation name; the repository remains `ipdecoder`.
+An interactive Bash toolkit for Linux network diagnostics and server administration.
 
 - Network discovery
 - Port scanning
