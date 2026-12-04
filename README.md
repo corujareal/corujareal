@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="assets/coruja-ascii.svg" width="780" alt="CORUJA — Observe. Understand. Adapt.">
+<img src="assets/coruja-ascii.svg" width="880" alt="CORUJA — Observe. Understand. Adapt.">
 
 **Cybersecurity Enthusiast | Security Tool Developer | Linux User**
 
-[English](#english-profile) · [Português](#perfil-em-português)
+[![ENGLISH](https://img.shields.io/badge/ENGLISH-C40233?style=for-the-badge&labelColor=101014)](#english-profile) [![PORTUGUÊS](https://img.shields.io/badge/PORTUGU%C3%8AS-C40233?style=for-the-badge&labelColor=101014)](#perfil-em-português) [![PROJECTS](https://img.shields.io/badge/PROJECTS-C40233?style=for-the-badge&labelColor=101014)](#public-projects)
 
 ![Python](https://img.shields.io/badge/Python-101010?style=for-the-badge&logo=python&logoColor=EF365B)
 ![C](https://img.shields.io/badge/C-101010?style=for-the-badge&logo=c&logoColor=EF365B)
@@ -16,7 +16,9 @@
 
 ---
 
-## ![01 // WHOAMI](https://img.shields.io/badge/01%20%2F%2F-WHOAMI-C40233?style=for-the-badge&labelColor=101014)
+## Identity
+
+![01 // WHOAMI](assets/section-01.svg)
 
 ### English profile
 
@@ -38,7 +40,9 @@ I believe that understanding how a system can be compromised is an important par
 
 ---
 
-## ![02 // AREAS OF INTEREST](https://img.shields.io/badge/02%20%2F%2F-AREAS%20OF%20INTEREST-C40233?style=for-the-badge&labelColor=101014)
+## Areas of interest
+
+![02 // AREAS OF INTEREST](assets/section-02.svg)
 
 - Offensive & Defensive Security
 - Red Team Methodologies
@@ -53,7 +57,14 @@ I believe that understanding how a system can be compromised is an important par
 
 ---
 
-## ![03 // PUBLIC PROJECTS](https://img.shields.io/badge/03%20%2F%2F-PUBLIC%20PROJECTS-C40233?style=for-the-badge&labelColor=101014)
+## Public projects
+
+![03 // PUBLIC PROJECTS](assets/section-03.svg)
+
+| | |
+|:---:|:---:|
+| [![RAVEN EYE — Web assessment / reconnaissance](assets/project-01.svg)](https://github.com/corujareal/Raven-Eye) | [![NETSENTINEL — Linux server / network diagnostics](assets/project-02.svg)](https://github.com/corujareal/NETSENTINEL) |
+| [![INVESTIGADOR — Asset intelligence / exposure review](assets/project-03.svg)](https://github.com/corujareal/investigador) | [![PORTSCAN — TCP sockets / networking fundamentals](assets/project-04.svg)](https://github.com/corujareal/Portscan-Simples) |
 
 ### [Raven-Eye](https://github.com/corujareal/Raven-Eye)
 
@@ -107,7 +118,9 @@ An educational TCP port scanner written in C, developed to explore low-level net
 
 ---
 
-## ![04 // TECHNICAL ARSENAL](https://img.shields.io/badge/04%20%2F%2F-TECHNICAL%20ARSENAL-C40233?style=for-the-badge&labelColor=101014)
+## Technical arsenal
+
+![04 // TECHNICAL ARSENAL](assets/section-04.svg)
 
 <div align="center">
 
@@ -122,7 +135,9 @@ An educational TCP port scanner written in C, developed to explore low-level net
 
 ---
 
-## ![05 // PHILOSOPHY](https://img.shields.io/badge/05%20%2F%2F-PHILOSOPHY-C40233?style=for-the-badge&labelColor=101014)
+## Philosophy
+
+![05 // PHILOSOPHY](assets/section-05.svg)
 
 ```text
 [+] Observe before acting.
@@ -139,6 +154,8 @@ Knowledge is not defined by the number of tools you know how to use, but by your
 ---
 
 ## Perfil em português
+
+![06 // Perfil em português](assets/section-06.svg)
 
 Sou entusiasta de segurança cibernética e desenvolvedor de ferramentas para pesquisa, aprendizado e avaliações autorizadas. Meus interesses incluem Linux, redes, segurança ofensiva e defensiva, OSINT, automação e desenvolvimento de software.
 
@@ -159,6 +176,6 @@ Sou entusiasta de segurança cibernética e desenvolvedor de ferramentas para pe
 
 *The quieter you become, the more you are able to hear.*
 
-![EOF](https://img.shields.io/badge/SESSION-EOF-C40233?style=for-the-badge&labelColor=101014)
+![EOF](assets/footer.svg)
 
 </div>
