@@ -4,6 +4,8 @@
 
 **Cybersecurity Enthusiast | Security Tool Developer | Linux User**
 
+[English](#english-profile) · [Português](#perfil-em-português)
+
 ![Python](https://img.shields.io/badge/Python-101010?style=for-the-badge&logo=python&logoColor=EF365B)
 ![C](https://img.shields.io/badge/C-101010?style=for-the-badge&logo=c&logoColor=EF365B)
 ![Bash](https://img.shields.io/badge/Bash-101010?style=for-the-badge&logo=gnubash&logoColor=EF365B)
@@ -15,6 +17,8 @@
 ---
 
 ## ![01 // WHOAMI](https://img.shields.io/badge/01%20%2F%2F-WHOAMI-C40233?style=for-the-badge&labelColor=101014)
+
+### English profile
 
 ```bash
 coruja@linux:~$ whoami
@@ -73,11 +77,26 @@ A modular framework designed for web security auditing, reconnaissance, vulnerab
 
 An interactive Bash toolkit for Linux network diagnostics and server administration.
 
-- Network discovery
-- Port scanning
-- DNS resolution
-- System information
-- Process and service analysis
+- Local network interfaces, routes and socket inspection
+- Single-endpoint TCP and HTTP connectivity checks
+- DNS resolution and system health diagnostics
+- Service status, logs and controlled service restarts
+- Local reports and multi-distribution dependency setup
+
+### [INVESTIGADOR](https://github.com/corujareal/investigador)
+
+![Python](https://img.shields.io/badge/Python-101010?style=flat-square&logo=python&logoColor=EF365B)
+![FastAPI](https://img.shields.io/badge/FastAPI-101010?style=flat-square&logo=fastapi&logoColor=EF365B)
+![OSINT](https://img.shields.io/badge/OSINT-C40233?style=flat-square)
+
+A local web application for open-source intelligence, authorized asset inventory and external exposure review, built with FastAPI and SQLite.
+
+- Website and infrastructure intelligence
+- Asset inventory and relationships
+- Evidence review and research history
+- Local dashboard and report exports
+
+See the [project README](https://github.com/corujareal/investigador#readme) for source availability, installation details and privacy boundaries.
 
 ### [Portscan-Simples](https://github.com/corujareal/Portscan-Simples)
 
@@ -119,9 +138,22 @@ Knowledge is not defined by the number of tools you know how to use, but by your
 
 ---
 
+## Perfil em português
+
+Sou entusiasta de segurança cibernética e desenvolvedor de ferramentas para pesquisa, aprendizado e avaliações autorizadas. Meus interesses incluem Linux, redes, segurança ofensiva e defensiva, OSINT, automação e desenvolvimento de software.
+
+| Projeto | Objetivo |
+| --- | --- |
+| [RavenEye](https://github.com/corujareal/Raven-Eye) | Reconhecimento e auditoria de segurança web |
+| [NETSENTINEL](https://github.com/corujareal/NETSENTINEL) | Diagnóstico de redes e administração de servidores Linux |
+| [Investigador](https://github.com/corujareal/investigador) | Inteligência de fontes abertas e revisão de exposição |
+| [Portscan-Simples](https://github.com/corujareal/Portscan-Simples) | Aprendizado de sockets e conexões TCP em C |
+
+**Observar. Entender. Adaptar.**
+
+---
+
 <div align="center">
-
-
 
 **THE NIGHT IS QUIET. THE SYSTEMS ARE NOT.**
 
