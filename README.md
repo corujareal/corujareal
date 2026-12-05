@@ -1,8 +1,13 @@
 <div align="center">
 
-<img src="assets/coruja-nightwatch.svg" width="640" alt="ፈᎧᏒᏬᏠᏗ — CORUJA, animated ASCII owl — Observe. Understand. Adapt.">
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="assets/coruja-cyberpunk-mobile-static.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/coruja-cyberpunk-static.svg">
+  <source media="(max-width: 600px)" srcset="assets/coruja-cyberpunk-mobile.svg">
+  <img src="assets/coruja-cyberpunk.svg" width="960" alt="ፈᎧᏒᏬᏠᏗ — CORUJA, animated cyberpunk ASCII owl — Observe. Understand. Adapt.">
+</picture>
 
-<sub>[Static banner / Versão estática](assets/coruja-nightwatch-static.svg)</sub>
+<sub>[Mobile banner / Celular](assets/coruja-cyberpunk-mobile.svg) · [Static banner / Versão estática](assets/coruja-cyberpunk-static.svg)</sub>
 
 **Cybersecurity Enthusiast | Security Tool Developer | Linux User**
 
