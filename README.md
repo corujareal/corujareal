@@ -1,6 +1,8 @@
 <div align="center">
 
-<img src="assets/coruja-ascii.svg" width="880" alt="CORUJA — Observe. Understand. Adapt.">
+<img src="assets/coruja-nightwatch.svg" width="640" alt="ፈᎧᏒᏬᏠᏗ — CORUJA, animated ASCII owl — Observe. Understand. Adapt.">
+
+<sub>[Static banner / Versão estática](assets/coruja-nightwatch-static.svg)</sub>
 
 **Cybersecurity Enthusiast | Security Tool Developer | Linux User**
 
