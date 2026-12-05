@@ -11,13 +11,13 @@
 
 **Cybersecurity Enthusiast | Security Tool Developer | Linux User**
 
-[![ENGLISH](https://img.shields.io/badge/ENGLISH-C40233?style=for-the-badge&labelColor=101014)](#english-profile) [![PORTUGUÊS](https://img.shields.io/badge/PORTUGU%C3%8AS-C40233?style=for-the-badge&labelColor=101014)](#perfil-em-português) [![PROJECTS](https://img.shields.io/badge/PROJECTS-C40233?style=for-the-badge&labelColor=101014)](#public-projects)
+[![ENGLISH](assets/hud-nav-en.svg)](#english-profile) [![PORTUGUÊS](assets/hud-nav-pt.svg)](#perfil-em-português) [![PROJECTS](assets/hud-nav-projects.svg)](#public-projects)
 
-![Python](https://img.shields.io/badge/Python-101010?style=for-the-badge&logo=python&logoColor=EF365B)
-![C](https://img.shields.io/badge/C-101010?style=for-the-badge&logo=c&logoColor=EF365B)
-![Bash](https://img.shields.io/badge/Bash-101010?style=for-the-badge&logo=gnubash&logoColor=EF365B)
-![Linux](https://img.shields.io/badge/Linux-101010?style=for-the-badge&logo=linux&logoColor=EF365B)
-![Git](https://img.shields.io/badge/Git-101010?style=for-the-badge&logo=git&logoColor=EF365B)
+![Python](assets/hud-tech-python.svg)
+![C](assets/hud-tech-c.svg)
+![Bash](assets/hud-tech-bash.svg)
+![Linux](assets/hud-tech-linux.svg)
+![Git](assets/hud-tech-git.svg)
 
 </div>
 
@@ -68,15 +68,19 @@ I believe that understanding how a system can be compromised is an important par
 
 ![03 // PUBLIC PROJECTS](assets/section-03.svg)
 
-| | |
-|:---:|:---:|
-| [![RAVEN EYE — Web assessment / reconnaissance](assets/project-01.svg)](https://github.com/corujareal/Raven-Eye) | [![NETSENTINEL — Linux server / network diagnostics](assets/project-02.svg)](https://github.com/corujareal/NETSENTINEL) |
-| [![INVESTIGADOR — Asset intelligence / exposure review](assets/project-03.svg)](https://github.com/corujareal/investigador) | [![PORTSCAN — TCP sockets / networking fundamentals](assets/project-04.svg)](https://github.com/corujareal/Portscan-Simples) |
+<div align="center">
+
+<a href="https://github.com/corujareal/Raven-Eye"><img src="assets/project-01.svg" width="420" alt="RAVEN EYE"></a>
+<a href="https://github.com/corujareal/NETSENTINEL"><img src="assets/project-02.svg" width="420" alt="NETSENTINEL"></a>
+<a href="https://github.com/corujareal/investigador"><img src="assets/project-03.svg" width="420" alt="INVESTIGADOR"></a>
+<a href="https://github.com/corujareal/Portscan-Simples"><img src="assets/project-04.svg" width="420" alt="PORTSCAN"></a>
+
+</div>
 
 ### [Raven-Eye](https://github.com/corujareal/Raven-Eye)
 
-![Python](https://img.shields.io/badge/Python-101010?style=flat-square&logo=python&logoColor=EF365B)
-![Security](https://img.shields.io/badge/Security-C40233?style=flat-square)
+![Python](assets/hud-tech-python.svg)
+![Security](assets/hud-tech-security.svg)
 
 A modular framework designed for web security auditing, reconnaissance, vulnerability analysis and information gathering.
 
@@ -90,8 +94,8 @@ A modular framework designed for web security auditing, reconnaissance, vulnerab
 
 ### [NETSENTINEL](https://github.com/corujareal/NETSENTINEL)
 
-![Bash](https://img.shields.io/badge/Bash-101010?style=flat-square&logo=gnubash&logoColor=EF365B)
-![Networking](https://img.shields.io/badge/Networking-C40233?style=flat-square)
+![Bash](assets/hud-tech-bash.svg)
+![Networking](assets/hud-tech-networking.svg)
 
 An interactive Bash toolkit for Linux network diagnostics and server administration.
 
@@ -103,9 +107,9 @@ An interactive Bash toolkit for Linux network diagnostics and server administrat
 
 ### [INVESTIGADOR](https://github.com/corujareal/investigador)
 
-![Python](https://img.shields.io/badge/Python-101010?style=flat-square&logo=python&logoColor=EF365B)
-![FastAPI](https://img.shields.io/badge/FastAPI-101010?style=flat-square&logo=fastapi&logoColor=EF365B)
-![OSINT](https://img.shields.io/badge/OSINT-C40233?style=flat-square)
+![Python](assets/hud-tech-python.svg)
+![FastAPI](assets/hud-tech-fastapi.svg)
+![OSINT](assets/hud-tech-osint.svg)
 
 A local web application for open-source intelligence, authorized asset inventory and external exposure review, built with FastAPI and SQLite.
 
@@ -118,8 +122,8 @@ See the [project README](https://github.com/corujareal/investigador#readme) for 
 
 ### [Portscan-Simples](https://github.com/corujareal/Portscan-Simples)
 
-![C](https://img.shields.io/badge/C-101010?style=flat-square&logo=c&logoColor=EF365B)
-![Educational](https://img.shields.io/badge/Educational-C40233?style=flat-square)
+![C](assets/hud-tech-c.svg)
+![Educational](assets/hud-tech-educational.svg)
 
 An educational TCP port scanner written in C, developed to explore low-level networking, socket programming and TCP connections.
 
@@ -131,12 +135,12 @@ An educational TCP port scanner written in C, developed to explore low-level net
 
 <div align="center">
 
-![Python](https://img.shields.io/badge/Python-101010?style=for-the-badge&logo=python&logoColor=EF365B)
-![C](https://img.shields.io/badge/C-101010?style=for-the-badge&logo=c&logoColor=EF365B)
-![Bash](https://img.shields.io/badge/Shell-101010?style=for-the-badge&logo=gnubash&logoColor=EF365B)
-![Linux](https://img.shields.io/badge/Linux-101010?style=for-the-badge&logo=linux&logoColor=EF365B)
-![Git](https://img.shields.io/badge/Git-101010?style=for-the-badge&logo=git&logoColor=EF365B)
-![SQLite](https://img.shields.io/badge/SQLite-101010?style=for-the-badge&logo=sqlite&logoColor=EF365B)
+![Python](assets/hud-tech-python.svg)
+![C](assets/hud-tech-c.svg)
+![Bash](assets/hud-tech-bash.svg)
+![Linux](assets/hud-tech-linux.svg)
+![Git](assets/hud-tech-git.svg)
+![SQLite](assets/hud-tech-sqlite.svg)
 
 </div>
 
