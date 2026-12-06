@@ -183,6 +183,18 @@ Sou entusiasta de segurança cibernética e desenvolvedor de ferramentas para pe
 
 <div align="center">
 
+**SUPPORT // DEVELOPMENT**
+
+Apoio voluntário ao desenvolvimento e à manutenção dos meus projetos. / Voluntary support for the development and maintenance of my projects.
+
+[![LivePix — Support Development](https://img.shields.io/badge/LIVEPIX-SUPPORT_DEVELOPMENT-C40233?style=for-the-badge&labelColor=101014)](https://livepix.gg/corujareal)
+
+</div>
+
+---
+
+<div align="center">
+
 **THE NIGHT IS QUIET. THE SYSTEMS ARE NOT.**
 
 *The quieter you become, the more you are able to hear.*
