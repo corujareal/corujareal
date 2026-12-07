@@ -1,0 +1,36 @@
+name: Public project telemetry
+on:
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/project-telemetry.yml'
+      - 'scripts/project-telemetry.mjs'
+permissions:
+  contents: write
+concurrency:
+  group: public-project-telemetry
+  cancel-in-progress: false
+jobs:
+  refresh:
+    if: github.repository == 'corujareal/corujareal' && github.event.repository.private == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+      - name: Generate public telemetry
+        env:
+          PROFILE_TRAFFIC_TOKEN: ${{ secrets.PROFILE_TRAFFIC_TOKEN }}
+        run: node scripts/project-telemetry.mjs
+      - name: Publish generated assets only
+        run: |
+          set -eu
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add assets/project-telemetry.svg assets/project-telemetry-mobile.svg assets/project-traffic.json
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m 'chore: refresh public project telemetry'
+          git pull --rebase origin main
+          git push origin HEAD:main

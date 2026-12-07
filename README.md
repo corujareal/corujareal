@@ -11,7 +11,7 @@
 
 **Cybersecurity Enthusiast | Security Tool Developer | Linux User**
 
-[![ENGLISH](assets/hud-nav-en.svg)](#english-profile) [![PORTUGUÊS](assets/hud-nav-pt.svg)](#perfil-em-português) [![PROJECTS](assets/hud-nav-projects.svg)](#public-projects)
+[![ENGLISH](assets/hud-nav-en.svg)](#english-profile) [![PORTUGUÊS](assets/hud-nav-pt.svg)](#perfil-em-português) [![PROJECTS](assets/hud-nav-projects.svg)](#public-projects) · [TELEMETRY](#public-project-telemetry)
 
 ![Python](assets/hud-tech-python.svg)
 ![C](assets/hud-tech-c.svg)
@@ -126,6 +126,32 @@ See the [project README](https://github.com/corujareal/investigador#readme) for 
 ![Educational](assets/hud-tech-educational.svg)
 
 An educational TCP port scanner written in C, developed to explore low-level networking, socket programming and TCP connections.
+
+---
+
+## Public project telemetry
+
+<div align="center">
+
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/project-telemetry-mobile.svg">
+  <img src="assets/project-telemetry.svg" width="880" alt="Public project telemetry: newest repository, latest published release, last push and default-branch commit, latest opened and merged pull requests, stars, forks and rolling repository traffic.">
+</picture>
+
+<sub>[Public repositories](https://github.com/corujareal?tab=repositories&type=public) · [Telemetry workflow](https://github.com/corujareal/corujareal/actions/workflows/project-telemetry.yml) · [Mobile panel](assets/project-telemetry-mobile.svg)</sub>
+
+</div>
+
+<details>
+<summary>Telemetry definitions / Como interpretar</summary>
+
+- **Newest public repository**: creation date, not a release. **Latest published release**: actual published GitHub release (pre-releases identified).
+- **Last push**: repository push timestamp. **Last default-branch commit**: commit's committer timestamp. Local `git pull` operations are not observable.
+- **Pull requests**: latest opened and merged PR across owned public repositories, plus total currently open.
+- **Profile-repo views · 30D**: page views of this public repository (not unique people or actual GitHub profile visits), over the previous 30 completed UTC days. Coverage is shown; collection requires an optional repository-scoped read-only traffic token. No invented counts.
+- **Scope**: owned public repositories only, excluding this profile repository from project statistics. Refresh scheduled every six hours (UTC); timestamps represent the last successful snapshot, not real-time data.
+
+</details>
 
 ---
 
