@@ -11,13 +11,17 @@
 
 **Cybersecurity Enthusiast | Security Tool Developer | Linux User**
 
-[![ENGLISH](assets/hud-nav-en.svg)](#english-profile) [![PORTUGUÊS](assets/hud-nav-pt.svg)](#perfil-em-português) [![PROJECTS](assets/hud-nav-projects.svg)](#public-projects) · [TELEMETRY](#public-project-telemetry)
+<p align="center">
+  <a href="#english-profile"><img src="assets/hud-nav-en.svg" width="132" alt="English"></a>
+  &nbsp;
+  <a href="#perfil-em-português"><img src="assets/hud-nav-pt.svg" width="132" alt="Português"></a>
+</p>
 
-![Python](assets/hud-tech-python.svg)
-![C](assets/hud-tech-c.svg)
-![Bash](assets/hud-tech-bash.svg)
-![Linux](assets/hud-tech-linux.svg)
-![Git](assets/hud-tech-git.svg)
+<p align="center">
+  <a href="#public-projects"><img src="assets/hud-nav-projects.svg" width="132" alt="Projects"></a>
+  &nbsp;
+  <a href="#public-project-telemetry"><img src="assets/hud-nav-status.svg" width="132" alt="Project status"></a>
+</p>
 
 </div>
 
@@ -161,12 +165,17 @@ An educational TCP port scanner written in C, developed to explore low-level net
 
 <div align="center">
 
-![Python](assets/hud-tech-python.svg)
-![C](assets/hud-tech-c.svg)
-![Bash](assets/hud-tech-bash.svg)
-![Linux](assets/hud-tech-linux.svg)
-![Git](assets/hud-tech-git.svg)
-![SQLite](assets/hud-tech-sqlite.svg)
+<p align="center">
+  <img src="assets/hud-tech-python.svg" width="92" alt="Python">
+  <img src="assets/hud-tech-c.svg" width="92" alt="C">
+  <img src="assets/hud-tech-bash.svg" width="92" alt="Bash">
+</p>
+
+<p align="center">
+  <img src="assets/hud-tech-linux.svg" width="92" alt="Linux">
+  <img src="assets/hud-tech-git.svg" width="92" alt="Git">
+  <img src="assets/hud-tech-sqlite.svg" width="92" alt="SQLite">
+</p>
 
 </div>
 
