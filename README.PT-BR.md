@@ -1,7 +1,5 @@
 <div align="center">
 
-[![English](assets/readme-lang/en.svg)](README.EN.md) [![Português](assets/readme-lang/pt.svg)](README.PT-BR.md)
-
 <picture>
   <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="assets/coruja-cyberpunk-mobile-static.svg">
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/coruja-cyberpunk-static.svg">
@@ -13,13 +11,12 @@
 
 **Entusiasta de cibersegurança · Desenvolvedor de ferramentas de segurança · Usuário Linux**
 
-![No repository license / Sem licença](assets/readme-lang/license.svg)
 
-![Edição em português](assets/readme-lang/entry-pt.svg)
+[![English](assets/readme-lang/switch-en.svg)](README.EN.md)
 
-[Menu de idiomas](README.md)
-
+**[Documentação](DOCUMENTATION.PT-BR.md)**
 </div>
+
 
 ## Identidade
 
@@ -160,7 +157,6 @@ Apoio voluntário ao desenvolvimento e à manutenção.
 
 *Observar. Entender. Adaptar.*
 
-[Menu de idiomas](README.md)
 
 <img src="assets/footer.svg" width="880" alt="Coruja">
 
