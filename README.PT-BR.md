@@ -49,38 +49,54 @@ Sou entusiasta de cibersegurança, apaixonado por compreender como os sistemas f
 
 ![Projetos públicos](assets/readme-lang/projects-pt.svg)
 
-<div align="center">
+### [![Raven Eye](assets/project-01-pt.svg)](https://github.com/corujareal/Raven-Eye)
 
-<a href="https://github.com/corujareal/Raven-Eye"><img src="assets/project-01.svg" width="420" alt="RAVEN EYE"></a>
-<a href="https://github.com/corujareal/NETSENTINEL"><img src="assets/project-02.svg" width="420" alt="NETSENTINEL"></a>
-<a href="https://github.com/corujareal/investigador"><img src="assets/project-03.svg" width="420" alt="INVESTIGADOR"></a>
-<a href="https://github.com/corujareal/Portscan-Simples"><img src="assets/project-04.svg" width="420" alt="PORTSCAN"></a>
-
-</div>
-
-### [Raven Eye](https://github.com/corujareal/Raven-Eye)
-
+![Python](assets/hud-tech-python.svg)
+![Security](assets/hud-tech-security.svg)
 [![GPL-3.0-only](assets/readme-lang/gpl.svg)](https://github.com/corujareal/Raven-Eye/blob/main/LICENSE)
 
 Ferramenta modular de auditoria web autorizada, reconhecimento e organização de evidências. A V7 permanece em preparação para beta; o scanner dedicado de vulnerabilidades foi descontinuado. Inclui crawling, integrações OSINT opcionais, persistência local e relatórios.
 
-### [NETSENTINEL](https://github.com/corujareal/NETSENTINEL)
+[Repositório](https://github.com/corujareal/Raven-Eye) · [Documentação](https://github.com/corujareal/Raven-Eye/blob/main/DOCUMENTATION.PT-BR.md)
 
+---
+
+### [![NETSENTINEL](assets/project-02-pt.svg)](https://github.com/corujareal/NETSENTINEL)
+
+![Bash](assets/hud-tech-bash.svg)
+![Networking](assets/hud-tech-networking.svg)
 [![MIT](assets/readme-lang/mit.svg)](https://github.com/corujareal/NETSENTINEL/blob/main/LICENSE)
 
 Kit Bash interativo para diagnóstico de redes e servidores Linux: interfaces, rotas, sockets, conectividade de endpoints, DNS, saúde do sistema, serviços e logs, reinício controlado, relatórios locais e instalação de dependências para diversas distribuições.
 
-### [Investigador](https://github.com/corujareal/investigador)
+[Repositório](https://github.com/corujareal/NETSENTINEL) · [Documentação](https://github.com/corujareal/NETSENTINEL/blob/main/DOCUMENTATION.PT-BR.md)
 
+---
+
+### [![Investigador](assets/project-03-pt.svg)](https://github.com/corujareal/investigador)
+
+![Python](assets/hud-tech-python.svg)
+![FastAPI](assets/hud-tech-fastapi.svg)
+![OSINT](assets/hud-tech-osint.svg)
 [![GPL-3.0-only](assets/readme-lang/gpl.svg)](https://github.com/corujareal/investigador/blob/main/LICENSE)
 
 Aplicação web local de OSINT e revisão autorizada de exposição, com FastAPI e SQLite. Oferece inteligência de infraestrutura, inventário de ativos, relações, revisão de evidências, histórico e exportação de relatórios. Consulte o README do projeto para requisitos e limites de privacidade.
 
-### [Portscan-Simples](https://github.com/corujareal/Portscan-Simples)
+[Repositório](https://github.com/corujareal/investigador) · [Documentação](https://github.com/corujareal/investigador/blob/main/DOCUMENTATION.PT-BR.md)
 
+---
+
+### [![Portscan-Simples](assets/project-04-pt.svg)](https://github.com/corujareal/Portscan-Simples)
+
+![C](assets/hud-tech-c.svg)
+![Educational](assets/hud-tech-educational.svg)
 [![MIT](assets/readme-lang/mit.svg)](https://github.com/corujareal/Portscan-Simples/blob/main/LICENSE)
 
 Scanner TCP educacional escrito em C, voltado aos fundamentos de sockets e programação de redes.
+
+[Repositório](https://github.com/corujareal/Portscan-Simples) · [Documentação](https://github.com/corujareal/Portscan-Simples/blob/main/DOCUMENTATION.PT-BR.md)
+
+---
 
 ## Estado dos projetos públicos
 

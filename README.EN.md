@@ -63,16 +63,7 @@ I believe that understanding how a system can be compromised is an important par
 
 ![03 // PUBLIC PROJECTS](assets/section-03.svg)
 
-<div align="center">
-
-<a href="https://github.com/corujareal/Raven-Eye"><img src="assets/project-01.svg" width="420" alt="RAVEN EYE"></a>
-<a href="https://github.com/corujareal/NETSENTINEL"><img src="assets/project-02.svg" width="420" alt="NETSENTINEL"></a>
-<a href="https://github.com/corujareal/investigador"><img src="assets/project-03.svg" width="420" alt="INVESTIGADOR"></a>
-<a href="https://github.com/corujareal/Portscan-Simples"><img src="assets/project-04.svg" width="420" alt="PORTSCAN"></a>
-
-</div>
-
-### [Raven-Eye](https://github.com/corujareal/Raven-Eye)
+### [![Raven Eye](assets/project-01.svg)](https://github.com/corujareal/Raven-Eye)
 
 ![Python](assets/hud-tech-python.svg)
 ![Security](assets/hud-tech-security.svg)
@@ -86,7 +77,11 @@ A modular tool for authorized web assessment, reconnaissance and evidence organi
 - Security reporting
 - Modular architecture
 
-### [NETSENTINEL](https://github.com/corujareal/NETSENTINEL)
+[Repository](https://github.com/corujareal/Raven-Eye) · [Documentation](https://github.com/corujareal/Raven-Eye/blob/main/DOCUMENTATION.EN.md)
+
+---
+
+### [![NETSENTINEL](assets/project-02.svg)](https://github.com/corujareal/NETSENTINEL)
 
 ![Bash](assets/hud-tech-bash.svg)
 ![Networking](assets/hud-tech-networking.svg)
@@ -100,7 +95,11 @@ An interactive Bash toolkit for Linux network diagnostics and server administrat
 - Service status, logs and controlled service restarts
 - Local reports and multi-distribution dependency setup
 
-### [INVESTIGADOR](https://github.com/corujareal/investigador)
+[Repository](https://github.com/corujareal/NETSENTINEL) · [Documentation](https://github.com/corujareal/NETSENTINEL/blob/main/DOCUMENTATION.EN.md)
+
+---
+
+### [![Investigador](assets/project-03.svg)](https://github.com/corujareal/investigador)
 
 ![Python](assets/hud-tech-python.svg)
 ![FastAPI](assets/hud-tech-fastapi.svg)
@@ -116,13 +115,19 @@ A local web application for open-source intelligence, authorized asset inventory
 
 See the [project README](https://github.com/corujareal/investigador#readme) for source availability, installation details and privacy boundaries.
 
-### [Portscan-Simples](https://github.com/corujareal/Portscan-Simples)
+[Repository](https://github.com/corujareal/investigador) · [Documentation](https://github.com/corujareal/investigador/blob/main/DOCUMENTATION.EN.md)
+
+---
+
+### [![Portscan-Simples](assets/project-04.svg)](https://github.com/corujareal/Portscan-Simples)
 
 ![C](assets/hud-tech-c.svg)
 ![Educational](assets/hud-tech-educational.svg)
 [![MIT](assets/readme-lang/mit.svg)](https://github.com/corujareal/Portscan-Simples/blob/main/LICENSE)
 
 An educational TCP port scanner written in C, developed to explore low-level networking, socket programming and TCP connections.
+
+[Repository](https://github.com/corujareal/Portscan-Simples) · [Documentation](https://github.com/corujareal/Portscan-Simples/blob/main/DOCUMENTATION.EN.md)
 
 ---
 
